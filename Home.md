@@ -1,1 +1,1 @@
-Welcome to the idle-miner wiki!
+Currently available only russian version.
